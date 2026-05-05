@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/portfolio-ana/static/css/main.1fdb326e.css",
+    "main.js": "/portfolio-ana/static/js/main.20db1721.js",
+    "static/media/foto_recortada.png": "/portfolio-ana/static/media/foto_recortada.33a54a866d238f3d024f.png",
+    "index.html": "/portfolio-ana/index.html",
+    "main.1fdb326e.css.map": "/portfolio-ana/static/css/main.1fdb326e.css.map",
+    "main.20db1721.js.map": "/portfolio-ana/static/js/main.20db1721.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1fdb326e.css",
+    "static/js/main.20db1721.js"
+  ]
+}
